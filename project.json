@@ -1,0 +1,6 @@
+{
+  "name": "nx-utils-library",
+  "projectType": "library",
+  "sourceRoot": "libs/utils/src",
+  "targets": {}
+}
